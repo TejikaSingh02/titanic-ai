@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+# Keep the model and data for this specific request as they are small enough and needed for the app
+# But usually we wouldn't commit large datasets. 
+# Data is < 1MB so it's fine. Model is ~2.5MB.
